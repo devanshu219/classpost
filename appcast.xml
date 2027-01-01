@@ -5,6 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>ClassPost</title>
 <link>https://devanshu219.github.io/classpost/appcast.xml</link>
 <item>
+<title>1.9.3</title>
+<pubDate>Fri, 01 Jan 2027 15:50:13 -0000</pubDate>
+<sparkle:version>31</sparkle:version>
+<sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/devanshu219/classpost/releases/download/v1.9.3/ClassPost-1.9.3.zip" sparkle:edSignature="4xnJ4ZW3zwMvhw9Zjym2S3Pc0ZMtuZh7rASYOw4se+2LzN+czdNGc18Sny/9RetyDUTPoympCSLP0xneX/tFCQ==" length="28283899" type="application/octet-stream"></enclosure>
+</item>
+<item>
 <title>1.9.2</title>
 <pubDate>Thu, 24 Dec 2026 06:47:28 +0000</pubDate>
 <sparkle:version>30</sparkle:version>
@@ -182,6 +190,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AxCMDTCnYBYYNZiIO0T4jUJJGaG+4wn2Fw1bKpl+Gh2lSrylJyVNs9YdubEcM4q3xXhhrxEXplooX6DCLyHMBg==
-length: 12172
+edSignature: lkn7A+rtOVo664R0C6CpeeRGpSCwdNr9BcfHs4Y68SlM3W95V6BPh1iOYizEX+yVbKlIX7alaKB+cqQhbdaJDQ==
+length: 12703
 -->
